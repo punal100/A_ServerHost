@@ -1,0 +1,22 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "{57EA9334-4179-6EF7-F9C8-75A0F9C0B79E}",
+	"Category": "",
+	"Description": "",
+	"Modules": [
+		{
+			"Name": "A_ServerHost",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	],
+	"Plugins": [
+		{
+			"Name": "ModelingToolsEditorMode",
+			"Enabled": true,
+			"TargetAllowList": [
+				"Editor"
+			]
+		}
+	]
+}
